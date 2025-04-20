@@ -1,4 +1,4 @@
-package SOLID.SingleResponsibilityPrinciple;
+package SOLID.SRP;
 
 public class MainSRP {
     public static void main(String[] args) {

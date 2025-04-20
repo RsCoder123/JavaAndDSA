@@ -1,4 +1,4 @@
-package SOLID.SingleResponsibilityPrinciple;
+package SOLID.SRP;
 
 public class SalaryService {
     public void updateSalary(int employeeID) {

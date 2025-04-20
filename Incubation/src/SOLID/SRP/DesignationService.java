@@ -1,4 +1,4 @@
-package SOLID.SingleResponsibilityPrinciple;
+package SOLID.SRP;
 
 public class DesignationService {
     public String getDesignation(int employeeID) {
