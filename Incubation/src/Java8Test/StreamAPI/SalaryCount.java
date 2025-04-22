@@ -1,9 +1,7 @@
-package StreamAPI;
+package Java8Test.StreamAPI;
 
-import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
-import java.util.stream.Stream;
 
 public class SalaryCount {
     public static void main(String args[]){

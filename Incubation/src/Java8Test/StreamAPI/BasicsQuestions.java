@@ -1,4 +1,4 @@
-package StreamAPI;
+package Java8Test.StreamAPI;
 
 import java.util.Arrays;
 import java.util.List;
