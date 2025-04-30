@@ -1,7 +1,26 @@
 package org.example.Entity;
 
+import lombok.*;
+
+import javax.persistence.Entity;
+import javax.persistence.Id;
+
+@Entity
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class Customer {
-    String firstname;
-    String lastName;
+    @Id
+    private String customerId;
+    private String firstName;
+    private String lastName;
+    private String street;
+    private String city;
+    private String state;
+    private String zipCode;
+    private String companyName;
+    private String designation;
 
 }
