@@ -16,6 +16,7 @@ public final class ImmutableClassExample {
             tempData.put(map.getKey(),map.getValue());
         }
         this.metaData = tempData;
+
     }
 
     public String getName() {
